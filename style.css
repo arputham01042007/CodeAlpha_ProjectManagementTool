@@ -1,0 +1,122 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+body {
+  background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1920') no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+  padding: 20px;
+}
+
+.container { max-width: 900px; margin: 0 auto; }
+
+/* Auth Screen - Purple gradient */
+#auth-screen {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  margin-top: 50px;
+  text-align: center;
+}
+
+#auth-screen h1 { margin-bottom: 20px; color: #fff; }
+#auth-screen input { border: none; }
+
+/* Buttons */
+button {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px 0;
+  font-weight: bold;
+}
+button:hover { background: #ee5253; }
+
+/* Header - dark blue */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  padding: 12px 18px;
+  border-radius: 10px;
+  color: white;
+}
+.header h2 { color: white; }
+
+.logout-btn { background: #e41e3f; }
+.logout-btn:hover { background: #b3122e; }
+
+/* Create project box - yellow */
+.box {
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  margin-bottom: 15px;
+}
+
+/* Project cards - teal/green */
+.project {
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.project:hover { transform: scale(1.01); transition: 0.2s; }
+
+/* Board columns - three different colors */
+.columns { display: flex; gap: 10px; }
+
+.column {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  min-height: 200px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.column:nth-child(1) { background: linear-gradient(135deg, #ffecd2, #fcb69f); }   /* To Do - peach */
+.column:nth-child(2) { background: linear-gradient(135deg, #a1c4fd, #c2e9fb); }   /* In Progress - blue */
+.column:nth-child(3) { background: linear-gradient(135deg, #d4fc79, #96e6a1); }   /* Done - green */
+
+.column h4 { margin-bottom: 10px; font-size: 14px; color: #333; }
+
+/* Tasks - white cards on colored columns */
+.task {
+  background: white;
+  border-left: 4px solid #ff6b6b;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+.task small { color: #888; display: block; margin-top: 3px; }
+
+.task-actions { margin-top: 6px; display: flex; gap: 5px; flex-wrap: wrap; }
+.task-actions button {
+  padding: 3px 6px;
+  font-size: 11px;
+  margin: 0;
+  background: #4a6cf7;
+  color: white;
+}
+.task-actions button:hover { background: #3852c9; }
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
